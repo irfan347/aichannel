@@ -72,6 +72,11 @@ td.target{outline:4px solid #16a34a;outline-offset:-4px}
 .bar.top{background:linear-gradient(180deg,#4ade80,#16a34a)}
 .val{font-size:34px;font-weight:800;margin-bottom:12px}
 .lab{font-size:30px;color:#94a3b8;margin-top:14px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:26px}
+.kpi{background:#0f172a;border:1.5px solid rgba(255,255,255,.12);border-radius:24px;padding:34px 30px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.kpi .k{font-size:28px;color:#94a3b8;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.kpi .v{font-size:84px;font-weight:800;margin-top:12px;color:#facc15;letter-spacing:-2px}
+.kpi .d{font-size:26px;color:#4ade80;font-weight:700;margin-top:6px}
 """
 LAND = "body{width:1920px;height:1080px}.area{left:110px;top:110px;width:1290px;height:800px}"
 VERT = ("body{width:1080px;height:1920px}.area{left:70px;top:190px;width:940px;height:1060px}"
@@ -211,6 +216,15 @@ def build_html(sc, words, sp, idx, n, vertical=False, clear=False):
         if not f:
             fx = ""
         inner = f"{tag}{head}<div class=sheet data-t=0.15 data-a=pop>{fx}<table><tr>{cols}</tr>{rows}</table></div>"
+    elif t == "kpis":
+        items = sc["items"]
+        ts = _list_times(words, [i["label"] for i in items], sp)
+        cards = "".join(f"<div class=kpi data-t={t0:.2f} data-a=pop><div class=k>{_e(i['label'])}</div>"
+                        f"<div class=v>{_e(i['value'])}</div>"
+                        + (f"<div class=d>{_e(i['note'])}</div>" if i.get("note") else "") + "</div>"
+                        for i, t0 in zip(items, ts))
+        head = f"<h2 data-t=0.1>{_e(sc['title'])}</h2>" if sc.get("title") else ""
+        inner = f"{tag}{head}<div class=kpis style='--n:{min(len(items), 2 if vertical else 3)}'>{cards}</div>"
     elif t == "chart":
         vals = sc["values"]; mx = max(vals); pre = sc.get("prefix", "")
         cols = ""

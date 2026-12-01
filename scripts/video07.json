@@ -1,0 +1,235 @@
+{
+  "title": "How to Build an Excel Dashboard With AI (Step by Step)",
+  "short_title": "Build an Excel dashboard with AI",
+  "thumbnail_file": "scripts/video07_thumbnail.png",
+  "description": "Your boss doesn't want a giant spreadsheet. In this video you'll build a simple, clean dashboard with a free AI chatbot, step by step:\n\n- Plan the dashboard with AI\n- Turn your data into a table (Ctrl + T)\n- Key numbers with SUM, COUNT and AVERAGE\n- A chart from a pivot table\n- Slicers to filter with one click\n- Conditional formatting to spot problems\n- An AI-written headline\n\nWorks in Excel and Google Sheets, with ChatGPT, Claude, Gemini or any free AI chatbot.\n\nSubscribe to Work Hacked for a new work shortcut every week.\n\nThis video uses AI-generated narration and visuals.\n\n#excel #dashboard #AItools",
+  "tags": [
+    "excel dashboard",
+    "how to make a dashboard in excel",
+    "excel dashboard tutorial",
+    "google sheets dashboard",
+    "slicer excel",
+    "pivot chart",
+    "chatgpt excel",
+    "ai excel",
+    "excel for beginners",
+    "excel tips",
+    "data visualization",
+    "productivity hacks"
+  ],
+  "short_scenes": [
+    0,
+    1,
+    5,
+    6,
+    8,
+    9,
+    14
+  ],
+  "scenes": [
+    {
+      "narration": "Your boss doesn't want a giant spreadsheet. They want one page that shows what's going on. Today we'll build an Excel dashboard with AI, step by step, in about ten minutes.",
+      "screen": {
+        "type": "title",
+        "tag": "Work Hacked",
+        "title": "Build an Excel **dashboard** with AI",
+        "subtitle": "One page your boss will love"
+      }
+    },
+    {
+      "narration": "A dashboard is simple. A few big numbers at the top, a chart or two, and a way to filter. That's it.",
+      "screen": {
+        "type": "steps",
+        "tag": "What it is",
+        "title": "Every good dashboard has",
+        "items": [
+          "A few big numbers",
+          "One or two charts",
+          "A filter"
+        ]
+      }
+    },
+    {
+      "narration": "Start by asking AI to plan it. Give it your column names and who the dashboard is for, and ask what it should show.",
+      "screen": {
+        "type": "chat",
+        "tag": "Plan it",
+        "user": "My sales data has Date, Region, Product and Amount. What 3 numbers and 2 charts should a dashboard for my manager show?",
+        "ai": "Numbers: total sales, number of orders, average order. Charts: sales by region, sales by month."
+      }
+    },
+    {
+      "narration": "Step one. Turn your data into a table. Click anywhere in it and press Control T. Tables grow automatically when you add new rows.",
+      "screen": {
+        "type": "checklist",
+        "tag": "Step 1",
+        "title": "Make it a table",
+        "items": [
+          "Click inside your data",
+          "Press Ctrl + T",
+          "New rows are included automatically"
+        ]
+      }
+    },
+    {
+      "narration": "Step two. The big numbers. Ask AI for the formulas. Total sales is a SUM. The number of orders is a COUNT. The average order is an AVERAGE.",
+      "screen": {
+        "type": "formula",
+        "tag": "Step 2",
+        "title": "Three simple formulas",
+        "formula": "=SUM(C:C)   =COUNT(C:C)   =AVERAGE(C:C)",
+        "cols": [
+          "Total sales",
+          "Orders",
+          "Average order"
+        ],
+        "rows": [
+          [
+            "?",
+            "?",
+            "?"
+          ]
+        ],
+        "result": [
+          "4,250",
+          "5",
+          "850"
+        ]
+      }
+    },
+    {
+      "narration": "Put each one in its own big, bold cell at the top of a new sheet. These are your key numbers, and they update on their own.",
+      "screen": {
+        "type": "kpis",
+        "tag": "Your key numbers",
+        "title": "The top of your dashboard",
+        "items": [
+          {
+            "label": "Total sales",
+            "value": "$4,250"
+          },
+          {
+            "label": "Orders",
+            "value": "5"
+          },
+          {
+            "label": "Average order",
+            "value": "$850"
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Step three. A chart. Make a pivot table of sales by region, like we did in the pivot table video, then insert a chart from it.",
+      "screen": {
+        "type": "chart",
+        "tag": "Step 3",
+        "title": "Sales by region",
+        "labels": [
+          "East",
+          "West",
+          "North"
+        ],
+        "values": [
+          2000,
+          1550,
+          700
+        ],
+        "prefix": "$"
+      }
+    },
+    {
+      "narration": "Not sure which chart to use? Ask. Columns compare things, lines show change over time, and pie charts are best avoided when you have many slices.",
+      "screen": {
+        "type": "chat",
+        "tag": "Pick the chart",
+        "user": "Which chart is best for sales by month, and which for sales by region?",
+        "ai": "Use a line chart for months, because it shows the trend. Use a column chart for regions, to compare them."
+      }
+    },
+    {
+      "narration": "Step four, the part that makes it feel like a real dashboard. A slicer. It's a set of buttons that filters everything with one click.",
+      "screen": {
+        "type": "steps",
+        "tag": "Step 4",
+        "title": "Add a slicer",
+        "items": [
+          "Click your pivot table",
+          "Excel: PivotTable Analyze, Insert Slicer",
+          "Sheets: Data, Add a slicer"
+        ]
+      }
+    },
+    {
+      "narration": "Now click East, and your chart shows only East. Click West, and it switches. Your manager can explore the data without touching a formula.",
+      "screen": {
+        "type": "bullets",
+        "tag": "Why it matters",
+        "title": "One click filters everything",
+        "items": [
+          "Click a region",
+          "Charts update instantly",
+          "No formulas needed"
+        ]
+      }
+    },
+    {
+      "narration": "Step five. Add color to spot problems fast. In Excel, use Conditional Formatting and Data Bars. In Google Sheets, use a color scale.",
+      "screen": {
+        "type": "checklist",
+        "tag": "Step 5",
+        "title": "Highlight what matters",
+        "items": [
+          "Excel: Home, Conditional Formatting",
+          "Data Bars or Color Scales",
+          "Sheets: Format, Conditional formatting"
+        ]
+      }
+    },
+    {
+      "narration": "Last, let AI write the headline. Paste your key numbers and ask for one short sentence to put at the top of the dashboard.",
+      "screen": {
+        "type": "chat",
+        "tag": "Pro tip",
+        "user": "Total sales 4,250, 5 orders, East is the top region. Write a one-line headline for my dashboard.",
+        "ai": "Sales reached $4,250 this month, led by the East region."
+      }
+    },
+    {
+      "narration": "Before you send it, check that your big numbers match the raw data, and that every chart has a clear title.",
+      "screen": {
+        "type": "checklist",
+        "tag": "Never skip this",
+        "title": "Before you share it",
+        "items": [
+          "Numbers match the data",
+          "Every chart has a title",
+          "Slicers work"
+        ]
+      }
+    },
+    {
+      "narration": "So, plan with AI, make a table, add your key numbers, a chart, a slicer and some color. That's a dashboard.",
+      "screen": {
+        "type": "steps",
+        "tag": "Recap",
+        "title": "Your 10-minute dashboard",
+        "items": [
+          "Plan it with AI",
+          "Key numbers",
+          "Chart and slicer",
+          "Color and headline"
+        ]
+      }
+    },
+    {
+      "narration": "If this helped, subscribe to Work Hacked. A new work shortcut every week.",
+      "screen": {
+        "type": "title",
+        "tag": "Work Hacked",
+        "title": "Subscribe for a new **work shortcut** every week",
+        "subtitle": "More Excel and AI shortcuts coming"
+      }
+    }
+  ]
+}
